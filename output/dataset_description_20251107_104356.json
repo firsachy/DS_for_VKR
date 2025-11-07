@@ -1,0 +1,28 @@
+{
+  "dataset_info": {
+    "creation_date": "2025-11-07 10:43:56",
+    "total_samples": 1750,
+    "total_features": 30,
+    "n_harmonics": 10,
+    "window_size": 8192,
+    "step_size": 4096,
+    "sampling_frequency": 42000,
+    "startup_cut_seconds": 5
+  },
+  "fault_types_distribution": {
+    "Нормальная работа": 350,
+    "Повреждение подшипника": 350,
+    "Обрыв стержня ротора": 350,
+    "Дисбаланс напряжений": 350,
+    "Короткое замыкание обмотки статора": 350
+  },
+  "feature_description": {
+    "harmonic_features": "Отношения амплитуд 10 гармоник к основной для каждой фазы",
+    "target_variable": "Тип неисправности электродвигателя"
+  },
+  "processing_parameters": {
+    "startup_cut": "Отсечение первых 5 секунд пускового режима",
+    "window_analysis": "Анализ скользящим окном с 50% перекрытием",
+    "fft_analysis": "Дискретное преобразование Фурье для выделения гармоник"
+  }
+}
